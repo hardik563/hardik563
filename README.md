@@ -367,7 +367,6 @@ gitGraph
 - ⬆️ Pushed 1 commit to [`hardik563/hardik-portfolio`](https://github.com/hardik563/hardik-portfolio)
 - ⬆️ Pushed 1 commit to [`hardik563/hardik-portfolio`](https://github.com/hardik563/hardik-portfolio)
 - ⬆️ Pushed 1 commit to [`hardik563/hardik563`](https://github.com/hardik563/hardik563)
-- ⬆️ Pushed 1 commit to [`hardik563/hardik563`](https://github.com/hardik563/hardik563)
 <!-- ACTIVITY:END -->
 
 <!-- LATEST RELEASES -->
