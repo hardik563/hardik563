@@ -400,7 +400,7 @@ _No releases yet._
 <!-- 🔥 AUTO-RANKED FEATURED PROJECTS — refreshed weekly by readme.yml -->
 <!-- ============================================================ -->
 <!-- FEATURED_PROJECTS:START -->
-<p align="center"><sub>🔥 Top 10 most-active repos · rich cards with topics, last-updated, watchers · ranked by recent commits + stars. Last updated 2026-11-23.</sub></p>
+<p align="center"><sub>🔥 Top 10 most-active repos · rich cards with topics, last-updated, watchers · ranked by recent commits + stars. Last updated 2026-11-30.</sub></p>
 
 <div align="center">
   <a href="https://github.com/hardik563/hardik-portfolio"><img src="./assets/featured/hardik-portfolio.svg" width="49%" alt="hardik-portfolio — featured project card" /></a>
@@ -462,7 +462,7 @@ _No releases yet._
 <p align="center"><sub>🔄 Auto-refreshed daily from GitHub's pinned-repos GraphQL API. Tracks new pins automatically.</sub></p>
 
 <!-- PINNED_REPOS:START -->
-<p align="center"><sub>🔄 Auto-refreshed daily · <b>12</b> active repos shown across <b>3</b> categories. Last updated 2026-11-29.</sub></p>
+<p align="center"><sub>🔄 Auto-refreshed daily · <b>12</b> active repos shown across <b>3</b> categories. Last updated 2026-11-30.</sub></p>
 
 <details>
 <summary align="center"><b>🛠️ Developer Tools</b> <sub>· 1</sub></summary>
