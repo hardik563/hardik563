@@ -353,11 +353,6 @@ gitGraph
    commit id: "c1"
    checkout main
    merge hardik-portfolio
-   branch hardik563
-   checkout hardik563
-   commit id: "c1"
-   checkout main
-   merge hardik563
 ```
 <!-- GITGRAPH:END -->
 
@@ -366,7 +361,6 @@ gitGraph
 <!-- ACTIVITY:START -->
 - ⬆️ Pushed 1 commit to [`hardik563/hardik-portfolio`](https://github.com/hardik563/hardik-portfolio)
 - ⬆️ Pushed 1 commit to [`hardik563/hardik-portfolio`](https://github.com/hardik563/hardik-portfolio)
-- ⬆️ Pushed 1 commit to [`hardik563/hardik563`](https://github.com/hardik563/hardik563)
 <!-- ACTIVITY:END -->
 
 <!-- LATEST RELEASES -->
