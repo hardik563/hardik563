@@ -348,6 +348,11 @@ print(me.philosophy())  # → Learn → Build → Practice → Improve.
 ```mermaid
 gitGraph
    commit id: "main"
+   branch PORTFOLIO-PROJECT-WEB-DEVELOPM
+   checkout PORTFOLIO-PROJECT-WEB-DEVELOPM
+   commit id: "c1"
+   checkout main
+   merge PORTFOLIO-PROJECT-WEB-DEVELOPM
    branch hardik-portfolio
    checkout hardik-portfolio
    commit id: "c1"
