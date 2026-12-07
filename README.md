@@ -399,10 +399,14 @@ _No releases yet._
 <!-- 🔥 AUTO-RANKED FEATURED PROJECTS — refreshed weekly by readme.yml -->
 <!-- ============================================================ -->
 <!-- FEATURED_PROJECTS:START -->
-<p align="center"><sub>🔥 Top 10 most-active repos · rich cards with topics, last-updated, watchers · ranked by recent commits + stars. Last updated 2026-11-30.</sub></p>
+<p align="center"><sub>🔥 Top 10 most-active repos · rich cards with topics, last-updated, watchers · ranked by recent commits + stars. Last updated 2026-12-07.</sub></p>
 
 <div align="center">
+  <a href="https://github.com/hardik563/PORTFOLIO-PROJECT-WEB-DEVELOPMENT"><img src="./assets/featured/PORTFOLIO-PROJECT-WEB-DEVELOPMENT.svg" width="49%" alt="PORTFOLIO-PROJECT-WEB-DEVELOPMENT — featured project card" /></a>
   <a href="https://github.com/hardik563/hardik-portfolio"><img src="./assets/featured/hardik-portfolio.svg" width="49%" alt="hardik-portfolio — featured project card" /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/hardik563/WANDERLUST"><img src="./assets/featured/WANDERLUST.svg" width="49%" alt="WANDERLUST — featured project card" /></a>
   <a href="https://github.com/hardik563/CODSOFT"><img src="./assets/featured/CODSOFT.svg" width="49%" alt="CODSOFT — featured project card" /></a>
 </div>
 <div align="center">
@@ -416,10 +420,6 @@ _No releases yet._
 <div align="center">
   <a href="https://github.com/hardik563/TAILWIND-WEB-DEVELOPMENT-JOURNEY"><img src="./assets/featured/TAILWIND-WEB-DEVELOPMENT-JOURNEY.svg" width="49%" alt="TAILWIND-WEB-DEVELOPMENT-JOURNEY — featured project card" /></a>
   <a href="https://github.com/hardik563/WEB-DEVELOPNMENT-AND-PROJECT"><img src="./assets/featured/WEB-DEVELOPNMENT-AND-PROJECT.svg" width="49%" alt="WEB-DEVELOPNMENT-AND-PROJECT — featured project card" /></a>
-</div>
-<div align="center">
-  <a href="https://github.com/hardik563/BAVORA"><img src="./assets/featured/BAVORA.svg" width="49%" alt="BAVORA — featured project card" /></a>
-  <a href="https://github.com/hardik563/CALLIVO"><img src="./assets/featured/CALLIVO.svg" width="49%" alt="CALLIVO — featured project card" /></a>
 </div>
 <!-- FEATURED_PROJECTS:END -->
 
@@ -461,7 +461,7 @@ _No releases yet._
 <p align="center"><sub>🔄 Auto-refreshed daily from GitHub's pinned-repos GraphQL API. Tracks new pins automatically.</sub></p>
 
 <!-- PINNED_REPOS:START -->
-<p align="center"><sub>🔄 Auto-refreshed daily · <b>14</b> active repos shown across <b>3</b> categories. Last updated 2026-12-06.</sub></p>
+<p align="center"><sub>🔄 Auto-refreshed daily · <b>14</b> active repos shown across <b>3</b> categories. Last updated 2026-12-07.</sub></p>
 
 <details>
 <summary align="center"><b>🛠️ Developer Tools</b> <sub>· 1</sub></summary>
