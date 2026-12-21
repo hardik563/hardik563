@@ -392,15 +392,15 @@ _No releases yet._
 <!-- 🔥 AUTO-RANKED FEATURED PROJECTS — refreshed weekly by readme.yml -->
 <!-- ============================================================ -->
 <!-- FEATURED_PROJECTS:START -->
-<p align="center"><sub>🔥 Top 10 most-active repos · rich cards with topics, last-updated, watchers · ranked by recent commits + stars. Last updated 2026-12-14.</sub></p>
+<p align="center"><sub>🔥 Top 10 most-active repos · rich cards with topics, last-updated, watchers · ranked by recent commits + stars. Last updated 2026-12-21.</sub></p>
 
 <div align="center">
   <a href="https://github.com/hardik563/PORTFOLIO-PROJECT-WEB-DEVELOPMENT"><img src="./assets/featured/PORTFOLIO-PROJECT-WEB-DEVELOPMENT.svg" width="49%" alt="PORTFOLIO-PROJECT-WEB-DEVELOPMENT — featured project card" /></a>
-  <a href="https://github.com/hardik563/hardik-portfolio"><img src="./assets/featured/hardik-portfolio.svg" width="49%" alt="hardik-portfolio — featured project card" /></a>
+  <a href="https://github.com/hardik563/WANDERLUST"><img src="./assets/featured/WANDERLUST.svg" width="49%" alt="WANDERLUST — featured project card" /></a>
 </div>
 <div align="center">
-  <a href="https://github.com/hardik563/WANDERLUST"><img src="./assets/featured/WANDERLUST.svg" width="49%" alt="WANDERLUST — featured project card" /></a>
   <a href="https://github.com/hardik563/CODSOFT"><img src="./assets/featured/CODSOFT.svg" width="49%" alt="CODSOFT — featured project card" /></a>
+  <a href="https://github.com/hardik563/hardik-portfolio"><img src="./assets/featured/hardik-portfolio.svg" width="49%" alt="hardik-portfolio — featured project card" /></a>
 </div>
 <div align="center">
   <a href="https://github.com/hardik563/DSA-ROAD-TO-PLACEMENT-"><img src="./assets/featured/DSA-ROAD-TO-PLACEMENT-.svg" width="49%" alt="DSA-ROAD-TO-PLACEMENT- — featured project card" /></a>
@@ -454,7 +454,7 @@ _No releases yet._
 <p align="center"><sub>🔄 Auto-refreshed daily from GitHub's pinned-repos GraphQL API. Tracks new pins automatically.</sub></p>
 
 <!-- PINNED_REPOS:START -->
-<p align="center"><sub>🔄 Auto-refreshed daily · <b>14</b> active repos shown across <b>3</b> categories. Last updated 2026-12-20.</sub></p>
+<p align="center"><sub>🔄 Auto-refreshed daily · <b>14</b> active repos shown across <b>3</b> categories. Last updated 2026-12-21.</sub></p>
 
 <details>
 <summary align="center"><b>🛠️ Developer Tools</b> <sub>· 1</sub></summary>
